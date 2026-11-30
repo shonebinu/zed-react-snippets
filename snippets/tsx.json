@@ -1,21 +1,18 @@
 {
   "exportType": {
     "prefix": "exptp",
-    "description": "exportType",
     "body": [
       "export type ${1:first} = {${2:second}}"
     ]
   },
   "exportInterface": {
     "prefix": "expint",
-    "description": "exportInterface",
     "body": [
       "export interface ${1:first} {${2:second}}"
     ]
   },
   "typescriptReactClassComponent": {
     "prefix": "tsrcc",
-    "description": "Creates a React component class with ES7 module system and TypeScript interfaces",
     "body": [
       "import React, { Component } from 'react'",
       "",
@@ -23,7 +20,7 @@
       "",
       "type State = {}",
       "",
-      "export default class ${1:ComponentName} extends Component<Props, State> {",
+      "export default class ${1:Component} extends Component<Props, State> {",
       "  state = {}",
       "",
       "  render() {",
@@ -32,11 +29,11 @@
       "    )",
       "  }",
       "}"
-    ]
+    ],
+    "description": "Creates a React component class with ES7 module system and TypeScript interfaces"
   },
   "typescriptReactClassExportComponent": {
     "prefix": "tsrce",
-    "description": "Creates a React component class with ES7 module system and TypeScript interfaces",
     "body": [
       "import React, { Component } from 'react'",
       "",
@@ -44,7 +41,7 @@
       "",
       "type State = {}",
       "",
-      "class ${1:ComponentName} extends Component<Props, State> {",
+      "class ${1:Component} extends Component<Props, State> {",
       "  state = {}",
       "",
       "  render() {",
@@ -54,99 +51,99 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React component class with ES7 module system and TypeScript interfaces"
   },
   "typescriptReactFunctionalExportComponent": {
     "prefix": "tsrfce",
-    "description": "Creates a React Functional Component with ES7 module system and TypeScript interface",
     "body": [
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "function ${1:ComponentName}({}: Props) {",
+      "function ${1:Component}({}: Props) {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Functional Component with ES7 module system and TypeScript interface"
   },
   "typescriptReactFunctionalComponent": {
     "prefix": "tsrfc",
-    "description": "Creates a React Functional Component with ES7 module system and TypeScript interface",
     "body": [
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "export default function ${1:ComponentName}({}: Props) {",
+      "export default function ${1:Component}({}: Props) {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}"
-    ]
+    ],
+    "description": "Creates a React Functional Component with ES7 module system and TypeScript interface"
   },
   "typescriptReactArrowFunctionExportComponent": {
     "prefix": "tsrafce",
-    "description": "Creates a React Arrow Function Component with ES7 module system and TypeScript interface",
     "body": [
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "const ${1:ComponentName} = (props: Props) => {",
+      "const ${1:Component} = (props: Props) => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Arrow Function Component with ES7 module system and TypeScript interface"
   },
   "typescriptReactArrowFunctionComponent": {
     "prefix": "tsrafc",
-    "description": "Creates a React Arrow Function Component with ES7 module system and TypeScript interface",
     "body": [
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "const ${1:ComponentName} = (props: Props) => {",
+      "const ${1:Component} = (props: Props) => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}"
-    ]
+    ],
+    "description": "Creates a React Arrow Function Component with ES7 module system and TypeScript interface"
   },
   "typescriptReactClassPureComponent": {
     "prefix": "tsrpc",
-    "description": "Creates a React pure component class with ES7 module system and TypeScript interface",
     "body": [
       "import React, { PureComponent } from 'react'",
       "",
       "type Props = {}",
       "",
-      "export default class ${1:ComponentName} extends PureComponent<Props> {",
+      "export default class ${1:Component} extends PureComponent<Props> {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
       "    )",
       "  }",
       "}"
-    ]
+    ],
+    "description": "Creates a React pure component class with ES7 module system and TypeScript interface"
   },
   "typescriptReactClassExportPureComponent": {
     "prefix": "tsrpce",
-    "description": "Creates a React pure component class with ES7 module system and TypeScript interface",
     "body": [
       "import React, { PureComponent } from 'react'",
       "",
       "type Props = {}",
       "",
-      "class ${1:ComponentName} extends PureComponent<Props> {",
+      "class ${1:Component} extends PureComponent<Props> {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -154,12 +151,12 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React pure component class with ES7 module system and TypeScript interface"
   },
   "typescriptReactClassComponentRedux": {
     "prefix": "tsrcredux",
-    "description": "Creates a React component class with connected redux and ES7 module system and TypeScript interfaces",
     "body": [
       "import { connect } from 'react-redux'",
       "import React, { Component } from 'react'",
@@ -168,7 +165,7 @@
       "",
       "type State = {}",
       "",
-      "export class ${1:ComponentName} extends Component<Props, State> {",
+      "export class ${1:Component} extends Component<Props, State> {",
       "  state = {}",
       "",
       "  render() {",
@@ -182,19 +179,19 @@
       "",
       "const mapDispatchToProps = {}",
       "",
-      "export default connect(mapStateToProps, mapDispatchToProps)(${1:ComponentName})"
-    ]
+      "export default connect(mapStateToProps, mapDispatchToProps)(${1:Component})"
+    ],
+    "description": "Creates a React component class with connected redux and ES7 module system and TypeScript interfaces"
   },
   "typescriptReactNativeArrowFunctionComponent": {
     "prefix": "tsrnf",
-    "description": "Creates a React Native Arrow Function Component with ES7 module system in TypeScript",
     "body": [
       "import { View, Text } from 'react-native'",
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "const ${1:ComponentName} = (props: Props) => {",
+      "const ${1:Component} = (props: Props) => {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -202,19 +199,19 @@
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Native Arrow Function Component with ES7 module system in TypeScript"
   },
   "typescriptReactNativeArrowFunctionComponentWithStyles": {
     "prefix": "tsrnfs",
-    "description": "Creates a React Native Arrow Function Component with ES7 module system, TypeScript interface and StyleSheet",
     "body": [
       "import { StyleSheet, Text, View } from 'react-native'",
       "import React from 'react'",
       "",
       "type Props = {}",
       "",
-      "const ${1:ComponentName} = (props: Props) => {",
+      "const ${1:Component} = (props: Props) => {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -222,65 +219,65 @@
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}",
+      "export default ${1:Component}",
       "",
       "const styles = StyleSheet.create({})"
-    ]
+    ],
+    "description": "Creates a React Native Arrow Function Component with ES7 module system, TypeScript interface and StyleSheet"
   },
   "reactArrowFunctionComponent": {
     "prefix": "rafc",
-    "description": "Creates a React Arrow Function Component with ES7 module system",
     "body": [
       "import React from 'react'",
       "",
-      "export const ${1:ComponentName} = () => {",
+      "export const ${1:Component} = () => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React Arrow Function Component with ES7 module system"
   },
   "reactArrowFunctionComponentWithPropTypes": {
     "prefix": "rafcp",
-    "description": "Creates a React Arrow Function Component with ES7 module system with PropTypes",
     "body": [
       "import React from 'react'",
       "import PropTypes from 'prop-types'",
       "",
-      "const ${1:ComponentName} = props => {",
+      "const ${1:Component} = props => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "${1:ComponentName}.propTypes = {}",
+      "${1:Component}.propTypes = {}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Arrow Function Component with ES7 module system with PropTypes"
   },
   "reactArrowFunctionExportComponent": {
     "prefix": "rafce",
-    "description": "Creates a React Arrow Function Component with ES7 module system",
     "body": [
       "import React from 'react'",
       "",
-      "const ${1:ComponentName} = () => {",
+      "const ${1:Component} = () => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Arrow Function Component with ES7 module system"
   },
   "reactClassComponent": {
     "prefix": "rcc",
-    "description": "Creates a React component class with ES7 module system",
     "body": [
       "import React, { Component } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends Component {",
+      "export default class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -288,16 +285,16 @@
       "  }",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React component class with ES7 module system"
   },
   "reactClassComponentPropTypes": {
     "prefix": "rccp",
-    "description": "Creates a React component class with PropTypes and ES7 module system",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React, { Component } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends Component {",
+      "export default class ${1:Component} extends Component {",
       "  static propTypes = {${2:second}: ${3:third}}",
       "",
       "  render() {",
@@ -307,16 +304,16 @@
       "  }",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React component class with PropTypes and ES7 module system"
   },
   "reactClassComponentRedux": {
     "prefix": "rcredux",
-    "description": "Creates a React component class with connected redux and ES7 module system",
     "body": [
       "import React, { Component } from 'react'",
       "import { connect } from 'react-redux'",
       "",
-      "export class ${1:ComponentName} extends Component {",
+      "export class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -328,18 +325,18 @@
       "",
       "const mapDispatchToProps = {}",
       "",
-      "export default connect(mapStateToProps, mapDispatchToProps)(${1:ComponentName})"
-    ]
+      "export default connect(mapStateToProps, mapDispatchToProps)(${1:Component})"
+    ],
+    "description": "Creates a React component class with connected redux and ES7 module system"
   },
   "reactClassComponentReduxPropTypes": {
     "prefix": "rcreduxp",
-    "description": "Creates a React component class with PropTypes with connected redux and ES7 module system",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React, { Component } from 'react'",
       "import { connect } from 'react-redux'",
       "",
-      "export class ${1:ComponentName} extends Component {",
+      "export class ${1:Component} extends Component {",
       "  static propTypes = {",
       "    ${2:second}: ${3:third}",
       "  }",
@@ -355,16 +352,16 @@
       "",
       "const mapDispatchToProps = {}",
       "",
-      "export default connect(mapStateToProps, mapDispatchToProps)(${1:ComponentName})"
-    ]
+      "export default connect(mapStateToProps, mapDispatchToProps)(${1:Component})"
+    ],
+    "description": "Creates a React component class with PropTypes with connected redux and ES7 module system"
   },
   "reactClassExportComponent": {
     "prefix": "rce",
-    "description": "Creates a React component class with ES7 module system",
     "body": [
       "import React, { Component } from 'react'",
       "",
-      "export class ${1:ComponentName} extends Component {",
+      "export class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -372,17 +369,17 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React component class with ES7 module system"
   },
   "reactClassExportComponentWithPropTypes": {
     "prefix": "rcep",
-    "description": "Creates a React component class with ES7 module system",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React, { Component } from 'react'",
       "",
-      "export class ${1:ComponentName} extends Component {",
+      "export class ${1:Component} extends Component {",
       "  static propTypes = {}",
       "",
       "  render() {",
@@ -392,16 +389,16 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React component class with ES7 module system"
   },
   "reactClassExportPureComponent": {
     "prefix": "rpce",
-    "description": "Creates a React pure component class with ES7 module system export",
     "body": [
       "import React, { PureComponent } from 'react'",
       "",
-      "export class ${1:ComponentName} extends PureComponent {",
+      "export class ${1:Component} extends PureComponent {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -409,16 +406,16 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React pure component class with ES7 module system export"
   },
   "reactClassPureComponent": {
     "prefix": "rpc",
-    "description": "Creates a React pure component class with ES7 module system",
     "body": [
       "import React, { PureComponent } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends PureComponent {",
+      "export default class ${1:Component} extends PureComponent {",
       "  render() {",
       "    return (",
       "      <div>${1:first}</div>",
@@ -426,16 +423,16 @@
       "  }",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React pure component class with ES7 module system"
   },
   "reactClassPureComponentWithPropTypes": {
     "prefix": "rpcp",
-    "description": "Creates a React component class with ES7 module system",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React, { PureComponent } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends PureComponent {",
+      "export default class ${1:Component} extends PureComponent {",
       "  static propTypes = {}",
       "",
       "  render() {",
@@ -445,63 +442,63 @@
       "  }",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React component class with ES7 module system"
   },
   "reactFunctionMemoComponent": {
     "prefix": "rmc",
-    "description": "Creates a React Memo Function Component with ES7 module system",
     "body": [
       "import React, { memo } from 'react'",
       "",
-      "const ${1:ComponentName} = memo(() => {",
+      "const ${1:Component} = memo(() => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "})",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Memo Function Component with ES7 module system"
   },
   "reactFunctionMemoComponentWithPropTypes": {
     "prefix": "rmcp",
-    "description": "Creates a React Memo Function Component with ES7 module system with PropTypes",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React, { memo } from 'react'",
       "",
-      "const ${1:ComponentName} = memo((props) => {",
+      "const ${1:Component} = memo((props) => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "})",
       "",
-      "${1:ComponentName}.propTypes = {}",
+      "${1:Component}.propTypes = {}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Memo Function Component with ES7 module system with PropTypes"
   },
   "reactFunctionalComponent": {
     "prefix": "rfc",
-    "description": "Creates a React Functional Component with ES7 module system",
     "body": [
       "import React from 'react'",
       "",
-      "export default function ${1:ComponentName}() {",
+      "export default function ${1:Component}() {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       ""
-    ]
+    ],
+    "description": "Creates a React Functional Component with ES7 module system"
   },
   "reactFunctionalComponentRedux": {
     "prefix": "rfcredux",
-    "description": "Creates a React functional component with connected redux and ES7 module system",
     "body": [
       "import React from 'react'",
       "import { connect } from 'react-redux'",
       "",
-      "export const ${1:ComponentName} = (props) => {",
+      "export const ${1:Component} = (props) => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
@@ -511,24 +508,24 @@
       "",
       "const mapDispatchToProps = {}",
       "",
-      "export default connect(mapStateToProps, mapDispatchToProps)(${1:ComponentName})"
-    ]
+      "export default connect(mapStateToProps, mapDispatchToProps)(${1:Component})"
+    ],
+    "description": "Creates a React functional component with connected redux and ES7 module system"
   },
   "reactFunctionalComponentReduxPropTypes": {
     "prefix": "rfcreduxp",
-    "description": "DEPRECATED: Creates a React functional component with PropTypes with connected redux and ES7 module system",
     "body": [
       "import PropTypes from 'prop-types'",
       "import React from 'react'",
       "import { connect } from 'react-redux'",
       "",
-      "export const ${1:ComponentName} = (props) => {",
+      "export const ${1:Component} = (props) => {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "${1:ComponentName}.propTypes = {",
+      "${1:Component}.propTypes = {",
       "  ${2:second}: PropTypes.${3:third}",
       "}",
       "",
@@ -536,158 +533,158 @@
       "",
       "const mapDispatchToProps = {}",
       "",
-      "export default connect(mapStateToProps, mapDispatchToProps)(${1:ComponentName})"
-    ]
+      "export default connect(mapStateToProps, mapDispatchToProps)(${1:Component})"
+    ],
+    "description": "DEPRECATED: Creates a React functional component with PropTypes with connected redux and ES7 module system"
   },
   "reactFunctionalComponentWithPropTypes": {
     "prefix": "rfcp",
-    "description": "Creates a React Functional Component with ES7 module system with PropTypes",
     "body": [
       "import React from 'react'",
       "import PropTypes from 'prop-types'",
       "",
-      "function ${1:ComponentName}(props) {",
+      "function ${1:Component}(props) {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "${1:ComponentName}.propTypes = {}",
+      "${1:Component}.propTypes = {}",
       "",
-      "export default ${1:ComponentName}",
+      "export default ${1:Component}",
       ""
-    ]
+    ],
+    "description": "Creates a React Functional Component with ES7 module system with PropTypes"
   },
   "reactFunctionalExportComponent": {
     "prefix": "rfce",
-    "description": "Creates a React Functional Component with ES7 module system",
     "body": [
       "import React from 'react'",
       "",
-      "function ${1:ComponentName}() {",
+      "function ${1:Component}() {",
       "  return (",
       "    <div>${1:first}</div>",
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
-    ]
+      "export default ${1:Component}"
+    ],
+    "description": "Creates a React Functional Component with ES7 module system"
   },
   "consoleAssert": {
     "prefix": "cas",
-    "description": "If the specified expression is false, the message is written to the console along with a stack trace",
     "body": [
       "console.assert(${1:first}, ${2:second})"
-    ]
+    ],
+    "description": "If the specified expression is false, the message is written to the console along with a stack trace"
   },
   "consoleClear": {
     "prefix": "ccl",
-    "description": "Clears the console",
     "body": [
       "console.clear()"
-    ]
+    ],
+    "description": "Clears the console"
   },
   "consoleCount": {
     "prefix": "cco",
-    "description": "Writes the the number of times that count() has been invoked at the same line and with the same label",
     "body": [
       "console.count(${1:first})"
-    ]
+    ],
+    "description": "Writes the the number of times that count() has been invoked at the same line and with the same label"
   },
   "consoleDir": {
     "prefix": "cdi",
-    "description": "Prints a JavaScript representation of the specified object",
     "body": [
       "console.dir(${1:first})"
-    ]
+    ],
+    "description": "Prints a JavaScript representation of the specified object"
   },
   "consoleError": {
     "prefix": "cer",
-    "description": "Displays a message in the console and also includes a stack trace from where the method was called",
     "body": [
       "console.error(${1:first})"
-    ]
+    ],
+    "description": "Displays a message in the console and also includes a stack trace from where the method was called"
   },
   "consoleGroup": {
     "prefix": "cgr",
-    "description": "Groups and indents all following output by an additional level, until console.groupEnd() is called.",
     "body": [
       "console.group('${1:first}')"
-    ]
+    ],
+    "description": "Groups and indents all following output by an additional level, until console.groupEnd() is called."
   },
   "consoleGroupEnd": {
     "prefix": "cge",
-    "description": "Closes out the corresponding console.group().",
     "body": [
       "console.groupEnd()"
-    ]
+    ],
+    "description": "Closes out the corresponding console.group()."
   },
   "consoleLog": {
     "prefix": "clg",
-    "description": "Displays a message in the console",
     "body": [
       "console.log(${1:first})"
-    ]
+    ],
+    "description": "Displays a message in the console"
   },
   "consoleTrace": {
     "prefix": "ctr",
-    "description": "Prints a stack trace from the point where the method was called",
     "body": [
       "console.trace(${1:first})"
-    ]
+    ],
+    "description": "Prints a stack trace from the point where the method was called"
   },
   "consoleLogObject": {
     "prefix": "clo",
-    "description": "Logs property with name.",
     "body": [
       "console.log('${1:first}', ${1:first})"
-    ]
+    ],
+    "description": "Logs property with name."
   },
   "consoleLogJson": {
     "prefix": "clj",
-    "description": "Logs stringified JSON property with name.",
     "body": [
       "console.log('${1:first}', JSON.stringify(${1:first}, null, 2))"
-    ]
+    ],
+    "description": "Logs stringified JSON property with name."
   },
   "consoleTime": {
     "prefix": "ctm",
-    "description": "Console time wrapper",
     "body": [
       "console.time('${1:first}')"
-    ]
+    ],
+    "description": "Console time wrapper"
   },
   "consoleTimeEnd": {
     "prefix": "cte",
-    "description": "Console time end wrapper",
     "body": [
       "console.timeEnd('${1:first}')"
-    ]
+    ],
+    "description": "Console time end wrapper"
   },
   "consoleWarn": {
     "prefix": "cwa",
-    "description": "Displays a message in the console but also displays a yellow warning icon along with the logged message",
     "body": [
       "console.warn(${1:first})"
-    ]
+    ],
+    "description": "Displays a message in the console but also displays a yellow warning icon along with the logged message"
   },
   "consoleInfo": {
     "prefix": "cin",
-    "description": "Displays a message in the console but also displays a blue information icon along with the logged message",
     "body": [
       "console.info(${1:first})"
-    ]
+    ],
+    "description": "Displays a message in the console but also displays a blue information icon along with the logged message"
   },
   "consoleTable": {
     "prefix": "ctl",
-    "description": "Logs table to console",
     "body": [
       "console.table([${1:first}])"
-    ]
+    ],
+    "description": "Logs table to console"
   },
   "useCallback": {
     "prefix": "useCallbackSnippet",
-    "description": "useCallback",
     "body": [
       "useCallback(",
       "  () => {",
@@ -700,14 +697,12 @@
   },
   "useContext": {
     "prefix": "useContextSnippet",
-    "description": "useContext",
     "body": [
       "const ${1:first} = useContext(${2:second})"
     ]
   },
   "useEffect": {
     "prefix": "useEffectSnippet",
-    "description": "useEffect",
     "body": [
       "useEffect(() => {",
       "  ${1:first}",
@@ -721,7 +716,6 @@
   },
   "useImperativeHandle": {
     "prefix": "useImperativeHandleSnippet",
-    "description": "useImperativeHandle",
     "body": [
       "useImperativeHandle(",
       "  ${1:first},",
@@ -734,7 +728,6 @@
   },
   "useLayoutEffect": {
     "prefix": "useLayoutEffectSnippet",
-    "description": "useLayoutEffect",
     "body": [
       "useLayoutEffect(() => {",
       "  ${1:first}",
@@ -747,49 +740,42 @@
   },
   "useMemo": {
     "prefix": "useMemoSnippet",
-    "description": "useMemo",
     "body": [
       "useMemo(() => ${1:first}, [${2:second}])"
     ]
   },
   "useReducer": {
     "prefix": "useReducerSnippet",
-    "description": "useReducer",
     "body": [
       "const [state, dispatch] = useReducer(${1:first}, ${2:second}, ${3:third})"
     ]
   },
   "useRef": {
     "prefix": "useRefSnippet",
-    "description": "useRef",
     "body": [
       "const ${1:first} = useRef(${2:second})"
     ]
   },
   "useState": {
     "prefix": "useStateSnippet",
-    "description": "useState",
     "body": [
-      "const [${1:first}, set${1/(.*)/${1:/capitalize}/}] = useState(${2:second})"
+      "const [${1:first}, set${2:State}] = useState(${2:second})"
     ]
   },
   "importAs": {
     "prefix": "ima",
-    "description": "importAs",
     "body": [
       "import { ${2:second} as ${3:third} } from '${1:first}'"
     ]
   },
   "importBrowserRouter": {
     "prefix": "imbr",
-    "description": "importBrowserRouter",
     "body": [
       "import { BrowserRouter as Router } from 'react-router-dom'"
     ]
   },
   "importBrowserRouterWithRouteAndNavLink": {
     "prefix": "imrr",
-    "description": "importBrowserRouterWithRouteAndNavLink",
     "body": [
       "import { BrowserRouter as Router, Route, NavLink } from 'react-router-dom'",
       ""
@@ -797,56 +783,48 @@
   },
   "importDestructing": {
     "prefix": "imd",
-    "description": "importDestructing",
     "body": [
       "import { ${2:second} } from '${1:first}'"
     ]
   },
   "importEverything": {
     "prefix": "ime",
-    "description": "importEverything",
     "body": [
       "import * as ${2:second} from '${1:first}'"
     ]
   },
   "importNoModuleName": {
     "prefix": "imn",
-    "description": "importNoModuleName",
     "body": [
       "import '${1:first}'"
     ]
   },
   "importPropTypes": {
     "prefix": "impt",
-    "description": "importPropTypes",
     "body": [
       "import PropTypes from 'prop-types'"
     ]
   },
   "importReact": {
     "prefix": "imr",
-    "description": "importReact",
     "body": [
       "import React from 'react'"
     ]
   },
   "importReactDom": {
     "prefix": "imrd",
-    "description": "importReactDom",
     "body": [
       "import ReactDOM from 'react-dom'"
     ]
   },
   "importReactWithComponent": {
     "prefix": "imrc",
-    "description": "importReactWithComponent",
     "body": [
       "import React, { Component } from 'react'"
     ]
   },
   "importReactWithComponentAndPropTypes": {
     "prefix": "imrcp",
-    "description": "importReactWithComponentAndPropTypes",
     "body": [
       "import React, { Component } from 'react'",
       "import PropTypes from 'prop-types'",
@@ -855,14 +833,12 @@
   },
   "importReactWithMemo": {
     "prefix": "imrm",
-    "description": "importReactWithMemo",
     "body": [
       "import React, { memo } from 'react'"
     ]
   },
   "importReactWithMemoAndPropTypes": {
     "prefix": "imrmp",
-    "description": "importReactWithMemoAndPropTypes",
     "body": [
       "import React, { memo } from 'react'",
       "import PropTypes from 'prop-types'",
@@ -871,14 +847,12 @@
   },
   "importReactWithPureComponent": {
     "prefix": "imrpc",
-    "description": "importReactWithPureComponent",
     "body": [
       "import React, { PureComponent } from 'react'"
     ]
   },
   "importReactWithPureComponentAndPropTypes": {
     "prefix": "imrpcp",
-    "description": "importReactWithPureComponentAndPropTypes",
     "body": [
       "import React, { PureComponent } from 'react'",
       "import PropTypes from 'prop-types'",
@@ -887,276 +861,270 @@
   },
   "importRouterLink": {
     "prefix": "imbrl",
-    "description": "importRouterLink",
     "body": [
       "import { Link } from 'react-router-dom'"
     ]
   },
   "importRouterNavLink": {
     "prefix": "imbrnl",
-    "description": "importRouterNavLink",
     "body": [
       "import { NavLink } from 'react-router-dom'"
     ]
   },
   "importRouterSetup": {
     "prefix": "imbrc",
-    "description": "importRouterSetup",
     "body": [
       "import { Route, Switch, NavLink, Link } from 'react-router-dom'"
     ]
   },
   "importRouterSwitch": {
     "prefix": "imbrs",
-    "description": "importRouterSwitch",
     "body": [
       "import { Switch } from 'react-router-dom'"
     ]
   },
   "import": {
     "prefix": "imp",
-    "description": "import",
     "body": [
       "import ${2:second} from '${1:first}'"
     ]
   },
   "propTypeArray": {
     "prefix": "pta",
-    "description": "Array prop type",
     "body": [
       "PropTypes.array"
-    ]
+    ],
+    "description": "Array prop type"
   },
   "propTypeArrayRequired": {
     "prefix": "ptar",
-    "description": "Array prop type required",
     "body": [
       "PropTypes.array.isRequired"
-    ]
+    ],
+    "description": "Array prop type required"
   },
   "propTypeBool": {
     "prefix": "ptb",
-    "description": "Bool prop type",
     "body": [
       "PropTypes.bool"
-    ]
+    ],
+    "description": "Bool prop type"
   },
   "propTypeBoolRequired": {
     "prefix": "ptbr",
-    "description": "Bool prop type required",
     "body": [
       "PropTypes.bool.isRequired"
-    ]
+    ],
+    "description": "Bool prop type required"
   },
   "propTypeFunc": {
     "prefix": "ptf",
-    "description": "Func prop type",
     "body": [
       "PropTypes.func"
-    ]
+    ],
+    "description": "Func prop type"
   },
   "propTypeFuncRequired": {
     "prefix": "ptfr",
-    "description": "Func prop type required",
     "body": [
       "PropTypes.func.isRequired"
-    ]
+    ],
+    "description": "Func prop type required"
   },
   "propTypeNumber": {
     "prefix": "ptn",
-    "description": "Number prop type",
     "body": [
       "PropTypes.number"
-    ]
+    ],
+    "description": "Number prop type"
   },
   "propTypeNumberRequired": {
     "prefix": "ptnr",
-    "description": "Number prop type required",
     "body": [
       "PropTypes.number.isRequired"
-    ]
+    ],
+    "description": "Number prop type required"
   },
   "propTypeObject": {
     "prefix": "pto",
-    "description": "Object prop type",
     "body": [
       "PropTypes.object"
-    ]
+    ],
+    "description": "Object prop type"
   },
   "propTypeObjectRequired": {
     "prefix": "ptor",
-    "description": "Object prop type required",
     "body": [
       "PropTypes.object.isRequired"
-    ]
+    ],
+    "description": "Object prop type required"
   },
   "propTypeString": {
     "prefix": "pts",
-    "description": "String prop type",
     "body": [
       "PropTypes.string"
-    ]
+    ],
+    "description": "String prop type"
   },
   "propTypeStringRequired": {
     "prefix": "ptsr",
-    "description": "String prop type required",
     "body": [
       "PropTypes.string.isRequired"
-    ]
+    ],
+    "description": "String prop type required"
   },
   "propTypeNode": {
     "prefix": "ptnd",
-    "description": "Anything that can be rendered: numbers, strings, elements or an array",
     "body": [
       "PropTypes.node"
-    ]
+    ],
+    "description": "Anything that can be rendered: numbers, strings, elements or an array"
   },
   "propTypeNodeRequired": {
     "prefix": "ptndr",
-    "description": "Anything that can be rendered: numbers, strings, elements or an array required",
     "body": [
       "PropTypes.node.isRequired"
-    ]
+    ],
+    "description": "Anything that can be rendered: numbers, strings, elements or an array required"
   },
   "propTypeElement": {
     "prefix": "ptel",
-    "description": "React element prop type",
     "body": [
       "PropTypes.element"
-    ]
+    ],
+    "description": "React element prop type"
   },
   "propTypeElementRequired": {
     "prefix": "ptelr",
-    "description": "React element prop type required",
     "body": [
       "PropTypes.element.isRequired"
-    ]
+    ],
+    "description": "React element prop type required"
   },
   "propTypeInstanceOf": {
     "prefix": "pti",
-    "description": "Is an instance of a class prop type",
     "body": [
       "PropTypes.instanceOf($0)"
-    ]
+    ],
+    "description": "Is an instance of a class prop type"
   },
   "propTypeInstanceOfRequired": {
     "prefix": "ptir",
-    "description": "Is an instance of a class prop type required",
     "body": [
       "PropTypes.instanceOf($0).isRequired"
-    ]
+    ],
+    "description": "Is an instance of a class prop type required"
   },
   "propTypeEnum": {
     "prefix": "pte",
-    "description": "Prop type limited to specific values by treating it as an enum",
     "body": [
       "PropTypes.oneOf(['$0'])"
-    ]
+    ],
+    "description": "Prop type limited to specific values by treating it as an enum"
   },
   "propTypeEnumRequired": {
     "prefix": "pter",
-    "description": "Prop type limited to specific values by treating it as an enum required",
     "body": [
       "PropTypes.oneOf(['$0']).isRequired"
-    ]
+    ],
+    "description": "Prop type limited to specific values by treating it as an enum required"
   },
   "propTypeOneOfType": {
     "prefix": "ptet",
-    "description": "An object that could be one of many types",
     "body": [
       "PropTypes.oneOfType([",
       "  $0",
       "])"
-    ]
+    ],
+    "description": "An object that could be one of many types"
   },
   "propTypeOneOfTypeRequired": {
     "prefix": "ptetr",
-    "description": "An object that could be one of many types required",
     "body": [
       "PropTypes.oneOfType([",
       "  $0",
       "]).isRequired"
-    ]
+    ],
+    "description": "An object that could be one of many types required"
   },
   "propTypeArrayOf": {
     "prefix": "ptao",
-    "description": "An array of a certain type",
     "body": [
       "PropTypes.arrayOf($0)"
-    ]
+    ],
+    "description": "An array of a certain type"
   },
   "propTypeArrayOfRequired": {
     "prefix": "ptaor",
-    "description": "An array of a certain type required",
     "body": [
       "PropTypes.arrayOf($0).isRequired"
-    ]
+    ],
+    "description": "An array of a certain type required"
   },
   "propTypeObjectOf": {
     "prefix": "ptoo",
-    "description": "An object with property values of a certain type",
     "body": [
       "PropTypes.objectOf($0)"
-    ]
+    ],
+    "description": "An object with property values of a certain type"
   },
   "propTypeObjectOfRequired": {
     "prefix": "ptoor",
-    "description": "An object with property values of a certain type required",
     "body": [
       "PropTypes.objectOf($0).isRequired"
-    ]
+    ],
+    "description": "An object with property values of a certain type required"
   },
   "propTypeShape": {
     "prefix": "ptsh",
-    "description": "An object taking on a particular shape",
     "body": [
       "PropTypes.shape({",
       "  $0",
       "})"
-    ]
+    ],
+    "description": "An object taking on a particular shape"
   },
   "propTypeShapeRequired": {
     "prefix": "ptshr",
-    "description": "An object taking on a particular shape required",
     "body": [
       "PropTypes.shape({",
       "  $0",
       "}).isRequired"
-    ]
+    ],
+    "description": "An object taking on a particular shape required"
   },
   "propTypeExact": {
     "prefix": "ptex",
-    "description": "An object with warnings on extra properties",
     "body": [
       "PropTypes.exact({",
       "  $0",
       "})"
-    ]
+    ],
+    "description": "An object with warnings on extra properties"
   },
   "propTypeExactRequired": {
     "prefix": "ptexr",
-    "description": "An object with warnings on extra properties required",
     "body": [
       "PropTypes.exact({",
       "  $0",
       "}).isRequired"
-    ]
+    ],
+    "description": "An object with warnings on extra properties required"
   },
   "propTypeAny": {
     "prefix": "ptany",
-    "description": "Any prop type",
     "body": [
       "PropTypes.any"
-    ]
+    ],
+    "description": "Any prop type"
   },
   "reactNativeComponent": {
     "prefix": "rnc",
-    "description": "reactNativeComponent",
     "body": [
       "import { Text, View } from 'react-native'",
       "import React, { Component } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends Component {",
+      "export default class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <View>",
@@ -1169,12 +1137,11 @@
   },
   "reactNativeComponentExport": {
     "prefix": "rnce",
-    "description": "reactNativeComponentExport",
     "body": [
       "import { Text, View } from 'react-native'",
       "import React, { Component } from 'react'",
       "",
-      "export class ${1:ComponentName} extends Component {",
+      "export class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <View>",
@@ -1184,17 +1151,16 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
+      "export default ${1:Component}"
     ]
   },
   "reactNativeComponentWithStyles": {
     "prefix": "rncs",
-    "description": "reactNativeComponentWithStyles",
     "body": [
       "import { Text, StyleSheet, View } from 'react-native'",
       "import React, { Component } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends Component {",
+      "export default class ${1:Component} extends Component {",
       "  render() {",
       "    return (",
       "      <View>",
@@ -1209,12 +1175,11 @@
   },
   "reactNativeFunctionalComponent": {
     "prefix": "rnf",
-    "description": "reactNativeFunctionalComponent",
     "body": [
       "import { View, Text } from 'react-native'",
       "import React from 'react'",
       "",
-      "export default function ${1:ComponentName}() {",
+      "export default function ${1:Component}() {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -1225,12 +1190,11 @@
   },
   "reactNativeFunctionalComponentWithStyles": {
     "prefix": "rnfs",
-    "description": "reactNativeFunctionalComponentWithStyles",
     "body": [
       "import { StyleSheet, Text, View } from 'react-native'",
       "import React from 'react'",
       "",
-      "export default function ${1:ComponentName}() {",
+      "export default function ${1:Component}() {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -1243,12 +1207,11 @@
   },
   "reactNativeFunctionalExportComponent": {
     "prefix": "rnfe",
-    "description": "reactNativeFunctionalExportComponent",
     "body": [
       "import { View, Text } from 'react-native'",
       "import React from 'react'",
       "",
-      "const ${1:ComponentName} = () => {",
+      "const ${1:Component} = () => {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -1256,17 +1219,16 @@
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}"
+      "export default ${1:Component}"
     ]
   },
   "reactNativeFunctionalExportComponentWithStyles": {
     "prefix": "rnfes",
-    "description": "reactNativeFunctionalExportComponentWithStyles",
     "body": [
       "import { StyleSheet, Text, View } from 'react-native'",
       "import React from 'react'",
       "",
-      "const ${1:ComponentName} = () => {",
+      "const ${1:Component} = () => {",
       "  return (",
       "    <View>",
       "      <Text>${1:first}</Text>",
@@ -1274,26 +1236,24 @@
       "  )",
       "}",
       "",
-      "export default ${1:ComponentName}",
+      "export default ${1:Component}",
       "",
       "const styles = StyleSheet.create({})"
     ]
   },
   "reactNativeImport": {
     "prefix": "imrn",
-    "description": "reactNativeImport",
     "body": [
       "import { ${1:first} } from 'react-native'"
     ]
   },
   "reactNativePureComponent": {
     "prefix": "rnpc",
-    "description": "reactNativePureComponent",
     "body": [
       "import { Text, View } from 'react-native'",
       "import React, { PureComponent } from 'react'",
       "",
-      "export default class ${1:ComponentName} extends PureComponent {",
+      "export default class ${1:Component} extends PureComponent {",
       "  render() {",
       "    return (",
       "      <View>",
@@ -1306,12 +1266,11 @@
   },
   "reactNativePureComponentExport": {
     "prefix": "rnpce",
-    "description": "reactNativePureComponentExport",
     "body": [
       "import { Text, View } from 'react-native'",
       "import React, { PureComponent } from 'react'",
       "",
-      "export class ${1:ComponentName} extends PureComponent {",
+      "export class ${1:Component} extends PureComponent {",
       "  render() {",
       "    return (",
       "      <View>",
@@ -1321,26 +1280,23 @@
       "  }",
       "}",
       "",
-      "export default ${1:ComponentName}"
+      "export default ${1:Component}"
     ]
   },
   "reactNativeStyles": {
     "prefix": "rnstyle",
-    "description": "reactNativeStyles",
     "body": [
       "const styles = StyleSheet.create({${1:first}})"
     ]
   },
   "importReduxConnect": {
     "prefix": "redux",
-    "description": "importReduxConnect",
     "body": [
       "import { connect } from 'react-redux'"
     ]
   },
   "reduxAction": {
     "prefix": "rxaction",
-    "description": "reduxAction",
     "body": [
       "export const ${1:first} = (payload) => ({",
       "  type: ${2:second},",
@@ -1351,14 +1307,12 @@
   },
   "reduxConst": {
     "prefix": "rxconst",
-    "description": "reduxConst",
     "body": [
       "export const ${1:first} = '${1:first}'"
     ]
   },
   "reduxReducer": {
     "prefix": "rxreducer",
-    "description": "reduxReducer",
     "body": [
       "const initialState = {}",
       "",
@@ -1377,7 +1331,6 @@
   },
   "reduxSelector": {
     "prefix": "rxselect",
-    "description": "reduxSelector",
     "body": [
       "import { createSelector } from 'reselect'",
       "",
@@ -1386,7 +1339,6 @@
   },
   "reduxSlice": {
     "prefix": "rxslice",
-    "description": "reduxSlice",
     "body": [
       "import { createSlice } from '@reduxjs/toolkit'",
       "",
@@ -1394,20 +1346,19 @@
       "",
       "}",
       "",
-      "const ${1:ComponentName} = createSlice({",
+      "const ${1:Component} = createSlice({",
       "  name: ${2:second},",
       "  initialState,",
       "  reducers: {}",
       "});",
       "",
-      "export const {} = ${1:ComponentName}.actions",
+      "export const {} = ${1:Component}.actions",
       "",
-      "export default ${1:ComponentName}.reducer"
+      "export default ${1:Component}.reducer"
     ]
   },
   "mappingToProps": {
     "prefix": "reduxmap",
-    "description": "mappingToProps",
     "body": [
       "const mapStateToProps = (state) => ({})",
       "",
@@ -1416,41 +1367,40 @@
   },
   "describeBlock": {
     "prefix": "desc",
-    "description": "Testing `describe` block",
     "body": [
       "describe('${1:first}', () => { ${2:second} })"
-    ]
+    ],
+    "description": "Testing `describe` block"
   },
   "itAsyncBlock": {
     "prefix": "tita",
-    "description": "Testing asynchronous `it` block",
     "body": [
       "it('should ${1:first}', async () => { ${2:second} })"
-    ]
+    ],
+    "description": "Testing asynchronous `it` block"
   },
   "itBlock": {
     "prefix": "tit",
-    "description": "Testing `it` block",
     "body": [
       "it('should ${1:first}', () => { ${2:second} })"
-    ]
+    ],
+    "description": "Testing `it` block"
   },
   "setupReactComponentTestWithRedux": {
     "prefix": "srtest",
-    "description": "Create test component",
     "body": [
       "import React from 'react'",
       "import renderer from 'react-test-renderer'",
       "import { Provider } from 'react-redux'",
       "",
       "import store from '~/store'",
-      "import { ${1:ComponentName} } from '../${1:${TM_FILENAME_BASE}}'",
+      "import { ${1:Component} } from '../${1:Component}'",
       "",
-      "describe('<${1:ComponentName} />', () => {",
+      "describe('<${1:Component} />', () => {",
       "  const defaultProps = {}",
       "  const wrapper = renderer.create(",
       "    <Provider store={store}>",
-      "     <${1:ComponentName} {...defaultProps} />",
+      "     <${1:Component} {...defaultProps} />",
       "    </Provider>,",
       "  )",
       "",
@@ -1458,21 +1408,21 @@
       "    expect(wrapper).toMatchSnapshot()",
       "  })",
       "})"
-    ]
+    ],
+    "description": "Create test component"
   },
   "setupReactNativeTest": {
     "prefix": "sntest",
-    "description": "setupReactNativeTest",
     "body": [
       "import 'react-native'",
       "import React from 'react'",
       "import renderer from 'react-test-renderer'",
       "",
-      "import ${1:ComponentName} from '../${1:${TM_FILENAME_BASE}}'",
+      "import ${1:Component} from '../${1:Component}'",
       "",
-      "describe('<${1:ComponentName} />', () => {",
+      "describe('<${1:Component} />', () => {",
       "  const defaultProps = {}",
-      "  const wrapper = renderer.create(<${1:ComponentName} {...defaultProps} />)",
+      "  const wrapper = renderer.create(<${1:Component} {...defaultProps} />)",
       "",
       "  test('render', () => {",
       "    expect(wrapper).toMatchSnapshot()",
@@ -1482,7 +1432,6 @@
   },
   "setupReactNativeTestWithRedux": {
     "prefix": "snrtest",
-    "description": "setupReactNativeTestWithRedux",
     "body": [
       "import 'react-native'",
       "import React from 'react'",
@@ -1490,13 +1439,13 @@
       "import { Provider } from 'react-redux'",
       "",
       "import store from '~/store'",
-      "import ${1:ComponentName} from '../${1:${TM_FILENAME_BASE}}'",
+      "import ${1:Component} from '../${1:Component}'",
       "",
-      "describe('<${1:ComponentName} />', () => {",
+      "describe('<${1:Component} />', () => {",
       "  const defaultProps = {}",
       "  const wrapper = renderer.create(",
       "    <Provider store={store}>",
-      "      <${1:ComponentName} {...defaultProps} />",
+      "      <${1:Component} {...defaultProps} />",
       "    </Provider>,",
       "  )",
       "",
@@ -1508,16 +1457,15 @@
   },
   "setupReactTest": {
     "prefix": "stest",
-    "description": "setupReactTest",
     "body": [
       "import React from 'react'",
       "import renderer from 'react-test-renderer'",
       "",
-      "import { ${1:ComponentName} } from '../${1:${TM_FILENAME_BASE}}'",
+      "import { ${1:Component} } from '../${1:Component}'",
       "",
-      "describe('<${1:ComponentName} />', () => {",
+      "describe('<${1:Component} />', () => {",
       "  const defaultProps = {}",
-      "  const wrapper = renderer.create(<${1:ComponentName} {...defaultProps} />)",
+      "  const wrapper = renderer.create(<${1:Component} {...defaultProps} />)",
       "",
       "  test('render', () => {",
       "    expect(wrapper).toMatchSnapshot()",
@@ -1527,170 +1475,166 @@
   },
   "testAsyncBlock": {
     "prefix": "testa",
-    "description": "Testing `asynchronous test` block",
     "body": [
       "test('should ${1:first}', async () => { ${2:second} })"
-    ]
+    ],
+    "description": "Testing `asynchronous test` block"
   },
   "testBlock": {
     "prefix": "test",
-    "description": "Testing `test` block",
     "body": [
       "test('should ${1:first}', () => { ${2:second} })"
-    ]
+    ],
+    "description": "Testing `test` block"
   },
   "exportDefault": {
     "prefix": "exp",
-    "description": "exportDefault",
     "body": [
       "export default ${1:first}"
     ]
   },
   "exportDestructing": {
     "prefix": "exd",
-    "description": "exportDestructing",
     "body": [
       "export { ${2:second} } from '${1:first}'"
     ]
   },
   "exportAs": {
     "prefix": "exa",
-    "description": "exportAs",
     "body": [
       "export { ${2:second} as ${3:third} } from '${1:first}'"
     ]
   },
   "exportNamedFunction": {
     "prefix": "enf",
-    "description": "Export named function",
     "body": [
       "export const ${1:first} = (${2:second}) => {${3:third}}"
-    ]
+    ],
+    "description": "Export named function"
   },
   "exportDefaultFunction": {
     "prefix": "edf",
-    "description": "Export default function",
     "body": [
       "export default (${1:first}) => {${2:second}}"
-    ]
+    ],
+    "description": "Export default function"
   },
   "exportDefaultNamedFunction": {
     "prefix": "ednf",
-    "description": "Export default named function",
     "body": [
       "export default function ${1:first}(${2:second}) {${3:third}}"
-    ]
+    ],
+    "description": "Export default named function"
   },
   "method": {
     "prefix": "met",
-    "description": "Creates a method inside a class",
     "body": [
       "${1:first} = (${2:second}) => {${3:third}}"
-    ]
+    ],
+    "description": "Creates a method inside a class"
   },
   "propertyGet": {
     "prefix": "pge",
-    "description": "Creates a getter property inside a class",
     "body": [
       "get ${1:first}() {",
       "  return this.${2:second}",
       "}"
-    ]
+    ],
+    "description": "Creates a getter property inside a class"
   },
   "propertySet": {
     "prefix": "pse",
-    "description": "Creates a setter property inside a class",
     "body": [
       "set ${1:first}(${2:second}) {${3:third}}"
-    ]
+    ],
+    "description": "Creates a setter property inside a class"
   },
   "forEach": {
     "prefix": "fre",
-    "description": "Creates a forEach statement",
     "body": [
       "${1:first}.forEach(${2:second} => {${3:third}})"
-    ]
+    ],
+    "description": "Creates a forEach statement"
   },
   "forOf": {
     "prefix": "fof",
-    "description": "Iterating over property names of iterable objects",
     "body": [
       "for(let ${1:first} of ${2:second}) {${3:third}}"
-    ]
+    ],
+    "description": "Iterating over property names of iterable objects"
   },
   "forIn": {
     "prefix": "fin",
-    "description": "Iterating over property values of iterable objects",
     "body": [
       "for(let ${1:first} in ${2:second}) {${3:third}}"
-    ]
+    ],
+    "description": "Iterating over property values of iterable objects"
   },
   "anonymousFunction": {
     "prefix": "anfn",
-    "description": "Creates an anonymous function",
     "body": [
       "(${1:first}) => { ${2:second} }"
-    ]
+    ],
+    "description": "Creates an anonymous function"
   },
   "namedFunction": {
     "prefix": "nfn",
-    "description": "Creates a named function",
     "body": [
       "const ${1:first} = (${2:second}) => { ${3:third} }"
-    ]
+    ],
+    "description": "Creates a named function"
   },
   "destructingObject": {
     "prefix": "dob",
-    "description": "Creates and assigns a local variable using object destructing",
     "body": [
       "const {${2:second}} = ${1:first}"
-    ]
+    ],
+    "description": "Creates and assigns a local variable using object destructing"
   },
   "destructingArray": {
     "prefix": "dar",
-    "description": "Creates and assigns a local variable using array destructing",
     "body": [
       "const [${2:second}] = ${1:first}"
-    ]
+    ],
+    "description": "Creates and assigns a local variable using array destructing"
   },
   "setInterval": {
     "prefix": "sti",
-    "description": "Executes the given function at specified intervals",
     "body": [
       "setInterval(() => { ${1:first} }, ${2:second})"
-    ]
+    ],
+    "description": "Executes the given function at specified intervals"
   },
   "setTimeOut": {
     "prefix": "sto",
-    "description": "Executes the given function after the specified delay",
     "body": [
       "setTimeout(() => { ${1:first} }, ${2:second})"
-    ]
+    ],
+    "description": "Executes the given function after the specified delay"
   },
   "promise": {
     "prefix": "prom",
-    "description": "Creates and returns a new Promise in the standard ES7 syntax",
     "body": [
       "return new Promise((resolve, reject) => { ${1:first} })"
-    ]
+    ],
+    "description": "Creates and returns a new Promise in the standard ES7 syntax"
   },
   "destructProps": {
     "prefix": "cp",
-    "description": "Creates and assigns a local variable using props destructing",
     "body": [
       "const { ${1:first} } = this.props"
-    ]
+    ],
+    "description": "Creates and assigns a local variable using props destructing"
   },
   "destructState": {
     "prefix": "cs",
-    "description": "Creates and assigns a local variable using state destructing",
     "body": [
       "const { ${1:first} } = this.state"
-    ]
+    ],
+    "description": "Creates and assigns a local variable using state destructing"
   },
   "classConstructor": {
     "prefix": "rconst",
-    "description": "Adds a default constructor for it('', () => {})the class that contains props as arguments",
     "body": [
       "constructor(props) {",
       "  super(props)",
@@ -1699,109 +1643,108 @@
       "     ${1:first}",
       "  }",
       "}"
-    ]
+    ],
+    "description": "Adds a default constructor for it('', () => {})the class that contains props as arguments"
   },
   "emptyState": {
     "prefix": "est",
-    "description": "Creates empty state object. To be used in a constructor.",
     "body": [
       "state = { ${1:first} }"
-    ]
+    ],
+    "description": "Creates empty state object. To be used in a constructor."
   },
   "componentDidMount": {
     "prefix": "cdm",
-    "description": "Invoked once, only on the client (not on the server), immediately after the initial rendering occurs.",
     "body": [
       "componentDidMount() { ${1:first} }"
-    ]
+    ],
+    "description": "Invoked once, only on the client (not on the server), immediately after the initial rendering occurs."
   },
   "shouldComponentUpdate": {
     "prefix": "scu",
-    "description": "Invoked before rendering when new props or state are being received. ",
     "body": [
       "shouldComponentUpdate(nextProps, nextState) { ${1:first} }"
-    ]
+    ],
+    "description": "Invoked before rendering when new props or state are being received. "
   },
   "componentDidUpdate": {
     "prefix": "cdup",
-    "description": "Invoked immediately after the component's updates are flushed to the DOM.",
     "body": [
       "componentDidUpdate(prevProps, prevState) { ${1:first}} "
-    ]
+    ],
+    "description": "Invoked immediately after the component's updates are flushed to the DOM."
   },
   "componentWillUnmount": {
     "prefix": "cwun",
-    "description": "Invoked immediately before a component is unmounted from the DOM.",
     "body": [
       "componentWillUnmount() {${1:first} }"
-    ]
+    ],
+    "description": "Invoked immediately before a component is unmounted from the DOM."
   },
   "getDerivedStateFromProps": {
     "prefix": "gdsfp",
-    "description": "Invoked right before calling the render method, both on the initial mount and on subsequent updates.",
     "body": [
       "static getDerivedStateFromProps(props, state) {${1:first}}"
-    ]
+    ],
+    "description": "Invoked right before calling the render method, both on the initial mount and on subsequent updates."
   },
   "getSnapshotBeforeUpdate": {
     "prefix": "gsbu",
-    "description": "Called right before mutations are made (e.g. before the DOM is updated)",
     "body": [
       "getSnapshotBeforeUpdate = (prevProps, prevState) => {${1:first}}"
-    ]
+    ],
+    "description": "Called right before mutations are made (e.g. before the DOM is updated)"
   },
   "createContext": {
     "prefix": "rcontext",
-    "description": "Create React context",
     "body": [
       "const ${1:first} = React.createContext()"
-    ]
+    ],
+    "description": "Create React context"
   },
   "createRef": {
     "prefix": "cref",
-    "description": "Create ref statement used inside constructor",
     "body": [
       "this.${1:first}Ref = React.createRef()"
-    ]
+    ],
+    "description": "Create ref statement used inside constructor"
   },
   "componentSetStateObject": {
     "prefix": "sst",
-    "description": "Performs a shallow merge of nextState into current state",
     "body": [
       "this.setState({${1:first}})"
-    ]
+    ],
+    "description": "Performs a shallow merge of nextState into current state"
   },
   "componentSetStateFunc": {
     "prefix": "ssf",
-    "description": "Performs a shallow merge of nextState into current state",
     "body": [
       "this.setState((state, props) => { return { ${1:first} }})"
-    ]
+    ],
+    "description": "Performs a shallow merge of nextState into current state"
   },
   "componentProps": {
     "prefix": "props",
-    "description": "Access component's props",
     "body": [
       "this.props.${1:first}"
-    ]
+    ],
+    "description": "Access component's props"
   },
   "componentState": {
     "prefix": "state",
-    "description": "componentState",
     "body": [
       "this.state.${1:first}"
     ]
   },
   "bindThis": {
     "prefix": "bnd",
-    "description": "Binds this to a method",
     "body": [
       "this.${1:first} = this.${1:first}.bind(this)"
-    ]
+    ],
+    "description": "Binds this to a method"
   },
   "commentBigBlock": {
     "prefix": "cmmb",
-    "description": "commentBigBlock",
     "body": [
       "/**",
       " * ${1:first}",
@@ -1810,7 +1753,6 @@
   },
   "hocComponentWithRedux": {
     "prefix": "hocredux",
-    "description": "hocComponentWithRedux",
     "body": [
       "import React from 'react'",
       "import { connect } from 'react-redux'",
@@ -1834,7 +1776,6 @@
   },
   "hocComponent": {
     "prefix": "hoc",
-    "description": "hocComponent",
     "body": [
       "import React from 'react'",
       "import PropTypes from 'prop-types'",
@@ -1851,7 +1792,6 @@
   },
   "typeofSnippet": {
     "prefix": "tpf",
-    "description": "typeofSnippet",
     "body": [
       "typeof ${1:first}"
     ]
